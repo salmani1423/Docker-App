@@ -1,0 +1,25 @@
+# Ignore source code (we only need the JAR)
+src/
+.git/
+.gitignore
+
+# Ignore IDE files
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+
+# Ignore build files except the JAR
+target/*
+!target/*.jar
+
+# Ignore Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# Ignore docs and configs
+README.md
+*.md
